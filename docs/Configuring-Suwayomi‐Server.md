@@ -13,7 +13,7 @@ The configuration file is written in HOCON. Google is your friend if you want to
 - Set `server.systemTrayEnabled` to false, it will prevent Suwayomi to attempt to create a System Tray icon.
 - Set `server.initialOpenInBrowserEnabled`to false, it will prevent Suwayomi to attempt to open a browser on startup.
 
-### My Suwayomi data directory/downloads size is getting to big
+### My Suwayomi data directory/downloads size is getting too big
 - Set `server.downloadsPath` to the desired path, if you only need to change where downloads are stored. You have to move/remove the existing downloads manually.
 - Set the special `server.rootDir` key if you need Suwayomi to use a custom data directory path, refer to [this section](#overriding-tachidesk-servers-data-directory-path). 
 
